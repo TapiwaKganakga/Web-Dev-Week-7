@@ -1,0 +1,77 @@
+/* General styling */
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 50px;
+  background: #f4f4f9;
+  color: #333;
+}
+
+/* Buttons */
+.animated-btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  margin: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+.animated-btn:hover {
+  transform: scale(1.1);
+  background: #0056b3;
+}
+
+/* Secondary button */
+.secondary {
+  background: #28a745;
+}
+.secondary:hover {
+  background: #1e7e34;
+}
+
+/* Box */
+.box {
+  width: 100px;
+  height: 100px;
+  background: coral;
+  margin: 20px auto;
+  border-radius: 10px;
+  transition: transform 1s ease;
+}
+.box.move {
+  transform: translateY(-100px) rotate(180deg);
+}
+
+/* Reusable pulse animation */
+@keyframes pulse {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.2); background: #ff9800; }
+  100% { transform: scale(1); }
+}
+.pulse {
+  animation: pulse 0.6s ease-in-out;
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.7);
+  justify-content: center;
+  align-items: center;
+}
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  animation: fadeIn 0.5s ease;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to   { opacity: 1; transform: scale(1); }
+}
